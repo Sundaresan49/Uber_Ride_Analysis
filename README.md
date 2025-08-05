@@ -38,21 +38,19 @@ Visualization: matplotlib (feature importance)
 ML Models: Random Forest (Classification & Regression)
 
 📷 Sample GUI
-(Include your screenshot here)
+<img width="402" height="368" alt="Screenshot 2025-08-05 184000" src="https://github.com/user-attachments/assets/f787a04e-7f82-4fae-9b37-b0bf6935ea5c" />
+
 
 🚀 How to Run
 Clone the repository
 
 Install dependencies:
 
-bash
-Copy
-Edit
 pip install pandas numpy scikit-learn joblib matplotlib
+
 Run the Tkinter app:
 
-bash
-Copy
-Edit
 python uber_predictor_gui.py
+
 Enter trip details and get purpose + fare predictions instantly!
+
